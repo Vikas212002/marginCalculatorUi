@@ -1,0 +1,23 @@
+[
+    {
+      "symbol": "NIFTY23AUG",
+      "name": "Nifty 50 August 2023",
+      "lotSize": 50
+    },
+    {
+      "symbol": "BANKNIFTY23AUG",
+      "name": "Bank Nifty August 2023",
+      "lotSize": 25
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd",
+      "lotSize": 10
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "lotSize": 5
+    }
+  ]
+  
